@@ -1,0 +1,30 @@
+pyCERR (pronounced 'pySir'), an open-source and GNU GPL copyrighted, stands for A Python-based Computational Environment for Radiological Research. pyCERR provides a platform for organizing imaging metadata and various modules for medical image analysis. These include image and dosimetry features, AI modeling workflows, visualization and data transformations.
+
+### Installing
+````
+pip install git+https://github.com/cerr/pyCERR/
+````
+
+### Sample Datasets
+
+
+### Community/Support
+* [CERR Google group](https://groups.google.com/forum/#!forum/cerr-forum)
+
+### Tutorials
+* [Dataclasses](https://github.com/cerr/pyCERR/wiki/Dataclasses)
+* [Data Import](https://github.com/cerr/pyCERR/wiki/Data-Import)
+* [Coordinate system](https://github.com/cerr/pyCERR/wiki/Coordinate-system)
+* [Viewer](https://github.com/cerr/pyCERR/wiki/Viewer)
+* [Dose](https://github.com/cerr/pyCERR/wiki/Dose)
+* [Scan](https://github.com/cerr/pyCERR/wiki/Scans)
+* [Structure](https://github.com/cerr/pyCERR/wiki/Structure)
+* [Beam](https://github.com/cerr/pyCERR/wiki/Beam)
+* [Deform](https://github.com/cerr/pyCERR/wiki/Deform)
+* [IBSI1 Radiomics](https://github.com/cerr/pyCERR/wiki/IBSI1-Radiomics)
+* [IBSI2 Radiomics](https://github.com/cerr/pyCERR/wiki/IBSI2-Radiomics)
+* [DVH: Dose Volume Histogram](https://github.com/cerr/pyCERR/wiki/DVH:-Dose-Volume-Histogram)
+* [ROE: Radiotherapy Outcomes Estimator](https://github.com/cerr/pyCERR/wiki/Radiotherapy-Outcomes-Estimator-(ROE))
+* [Building AI Models with CERR](https://github.com/cerr/pyCERR/wiki/Building-AI-Models-with-CERR)
+* [Unit Testing](https://github.com/cerr/CERR/wiki/Unit-Testing)
+
