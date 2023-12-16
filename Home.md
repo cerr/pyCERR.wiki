@@ -1,4 +1,4 @@
-pyCERR (pronounced 'pySir'), an open-source and GNU GPL copyrighted, stands for A Python-based Computational Environment for Radiological Research. pyCERR provides a platform for organizing imaging metadata and various modules for medical image analysis. These include image and dosimetry features, AI modeling workflows, visualization and data transformations.
+pyCERR (pronounced 'pySir'), an open-source and GNU GPL copyrighted software, stands for A Python-based Computational Environment for Radiological Research. pyCERR provides a platform for organizing imaging metadata and various modules for medical image analysis. These include image and dosimetry features, AI modeling workflows, visualization and data transformations.
 
 ### Installing
 ````
