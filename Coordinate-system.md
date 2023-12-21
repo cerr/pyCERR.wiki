@@ -8,10 +8,17 @@ The 1st dimension of scanArray3M corresponds to rows of the scan and their direc
 The 2nd dimension corresponds to the columns of the scan and their direction cosine matches `LPS` system column direction cosine (e.g. last 3 elements of `ImageOrientationPatient (0020,0037)` DICOM tag)
 The 3rd dimension of scanArray3M corresponds to the slices of the scan. Slices of `scanArray` are sorted in the reverse order of dot product between `ImagePositionPatient` and `sliceNormal`, where `ImagePositionPatient` is the `(x,y,z)` coordinates in LPS coordinate system of top left voxel of the slice and `sliceNormal` is the cross product between row and column direction cosines.
 
+The orientation of rows, cols, slcs of scanArray along patient anatomy can be obtained as follows:
+````
+planC.scan[0].getScanOrientation()
+````
+The getScanOrientation routine returns a three character string with the 1st character corresponding to the direction of columns, 2nd corresponding to the direction of rows and the 3rd corresponding to the direction of slices.
+
 CERR assigns virtual coordinates to `scanArray` such that `x` increases along columns, `y` decreases along rows and `z` increases along slices. The physical “virtual” coordinates of scanArray can be accessed by
 ````
 xV, yV, zV = planC.scan[scanNum]. getScanXYZVals ()
 ````
+
 
 #### How to convert `DICOM (row,col,slice)` to `CERR (cerrX, cerrY, cerrZ)`
 The transformation matrix between `CERR (cerrX, cerrY, cerrZ)` coordinates and `DICOM (row,col,slice)` is stored under
