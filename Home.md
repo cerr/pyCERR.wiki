@@ -5,6 +5,11 @@ pyCERR (pronounced 'pySir'), an open-source and GNU GPL copyrighted software, st
 pip install git+https://github.com/cerr/pyCERR/
 ````
 
+### Uninstalling
+````
+pip uninstall pycerr
+````
+
 ### Sample Datasets
 
 
