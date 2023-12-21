@@ -18,7 +18,7 @@ pip uninstall pycerr
 
 ### Tutorials
 * [Dataclasses](https://github.com/cerr/pyCERR/wiki/Dataclasses)
-* [Data Import](https://github.com/cerr/pyCERR/wiki/Data-Import)
+* [Data Import and Export](https://github.com/cerr/pyCERR/wiki/Data-ImportExport)
 * [Coordinate system](https://github.com/cerr/pyCERR/wiki/Coordinate-system)
 * [Viewer](https://github.com/cerr/pyCERR/wiki/Viewer)
 * [Dose](https://github.com/cerr/pyCERR/wiki/Dose)
