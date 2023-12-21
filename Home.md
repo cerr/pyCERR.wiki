@@ -10,7 +10,8 @@ pip install git+https://github.com/cerr/pyCERR/
 pip uninstall pycerr
 ````
 
-### Sample Datasets
+### Example use-cases
+* [Jupyter Notebooks](https://github.com/cerr/pyCERR-Notebooks)
 
 
 ### Community/Support
