@@ -61,5 +61,5 @@ planC.structure[structNum].save_nii(strNiiFile, planC)
 ````
 scanNiiFile = r'path/to/export/niiScan.nii.gz'
 scanNum = 0 # index of scan to export to nii
-planC.scan[scanNum].save_nii(scanNiiFile , planC)
+planC.scan[scanNum].save_nii(scanNiiFile)
 ````
