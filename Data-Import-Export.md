@@ -1,5 +1,5 @@
 ## Importing to planC
-CERR supports importing from DICOM and [NIfTI](https://nifti.nimh.nih.gov/) file formats. DICOM modalities include CT, PT, MR, RTSTRUCT, RTDOSE; and scans and segmentation stored in NIfTI. Currently, DICOM scan consisting of a single frame per DICOM file is supported.
+CERR supports importing from DICOM and [NIfTI](https://nifti.nimh.nih.gov/) file formats. Supported image modalities include: DICOM CT, PT, MR, RTSTRUCT, RTDOSE; and scans and segmentation stored in NIfTI. Currently, DICOM scans consisting of single-slice-per-DICOM-file are supported.
 
 #### Reading a DICOM directory into planC
 CERR can read all supported imaging objects from a directory and its sub-directories. For example, the following code snippet reads a directory into a planC object.
