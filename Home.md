@@ -12,16 +12,20 @@ pip install "pyCERR[napari] @ git+https://github.com/cerr/pyCERR"
 ### Uninstalling
 ````
 pip uninstall pycerr
-````
+````  
 
-### Example use-cases
-* [Jupyter Notebooks](https://github.com/cerr/pyCERR-Notebooks)
+------  
 
+## Documentation
+* [pyCERR modules](https://pycerr.readthedocs.io/en/latest/)  
 
-### Community/Support
-* [CERR Google group](https://groups.google.com/forum/#!forum/cerr-forum)
-
-### Tutorials
+## Community/Support  
+* [CERR Google group](https://groups.google.com/forum/#!forum/cerr-forum)  
+    
+## Example use-cases
+* [Jupyter Notebooks](https://github.com/cerr/pyCERR-Notebooks)  
+  
+## Tutorials  
 * [Dataclasses](https://github.com/cerr/pyCERR/wiki/Dataclasses)
 * [Data Import and Export](https://github.com/cerr/pyCERR/wiki/Data-ImportExport)
 * [Coordinate system](https://github.com/cerr/pyCERR/wiki/Coordinate-system)
