@@ -11,7 +11,7 @@ pip install "pyCERR[napari] @ git+https://github.com/cerr/pyCERR"
 
 ### Uninstalling
 ````
-pip uninstall pycerr
+pip uninstall -y pycerr
 ````  
 
 ------  
